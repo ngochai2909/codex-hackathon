@@ -11,6 +11,69 @@ khong sua trung file, khong commit folder tham chieu, va giam conflict khi merge
 
 Moi nguoi lam tren branch rieng. Khong commit truc tiep len `main`.
 
+## Current Progress
+
+Cap nhat tren branch `import/backend-core`:
+
+- DONE: da them file quy uoc import nay.
+- DONE: da import backend core/data model:
+  - `src/core/`
+  - `src/db/`
+  - `src/models/schemas.py`
+- DONE: da import database migrations:
+  - `alembic.ini`
+  - `alembic/`
+- DONE: da import ingestion, agent pipeline, worker:
+  - `src/agent/`
+  - `src/ingestion/`
+  - `src/worker/`
+- DONE: da import service layer:
+  - `src/services/activity.py`
+  - `src/services/final_test.py`
+  - `src/services/learning_path.py`
+  - `src/services/mastery.py`
+  - `src/services/practice_loop.py`
+  - `src/services/representative.py`
+  - `src/services/tutor.py`
+- DONE: da import FastAPI app va route modules:
+  - `src/api/deps.py`
+  - `src/api/errors.py`
+  - `src/api/main.py`
+  - `src/api/routes/`
+- DONE: da import backend tests tu reference va bo scaffold tests cu:
+  - `tests/conftest.py`
+  - `tests/test_*.py`
+  - `tests/unit/`
+  - `tests/eval/.gitkeep`
+  - `tests/integration/.gitkeep`
+
+Chua sua cac file shared sau de tranh conflict:
+
+```text
+Dockerfile
+docker-compose.yml
+docker-compose.prod.yml
+Makefile
+README.md
+.env.example
+requirements.txt
+pyproject.toml
+src/main.py
+src/config.py
+src/api/routes.py
+```
+
+Ghi chu cho integration owner: reference app moi chay qua `src.api.main:app`.
+Repo hien tai van con scaffold cu `src/main.py`, `src/config.py`,
+`src/api/routes.py`, `src/agents/`, va `src/services/llm.py`. Khong nen de
+Nguoi 2 xu ly cac file nay; nen xu ly trong branch integration sau khi backend
+va frontend da merge.
+
+Nguoi 2 co the tiep tuc tren `import/frontend-docs` va chi copy cac path trong
+pham vi frontend/docs ben duoi. Neu can API contract, khong sua `src/`; ghi lai
+endpoint can doi de Nguoi 1 hoac integration owner xu ly.
+
+
 ## Folder Tham Chieu
 
 `C2-App-083-main (2)/` chi dung de doc/copy code.
