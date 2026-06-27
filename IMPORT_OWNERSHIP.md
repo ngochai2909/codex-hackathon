@@ -73,6 +73,13 @@ Nguoi 2 co the tiep tuc tren `import/frontend-docs` va chi copy cac path trong
 pham vi frontend/docs ben duoi. Neu can API contract, khong sua `src/`; ghi lai
 endpoint can doi de Nguoi 1 hoac integration owner xu ly.
 
+Verification da chay tren branch nay:
+
+- PASS: `python3 -m compileall src tests`
+- NOT RUN: `python -m ruff check src tests` vi workspace khong co `.venv/bin/python`, `python` khong ton tai, va `python3` chua cai module `ruff`.
+- NOT RUN: `python -m pytest` vi workspace khong co `.venv/bin/python`, `python` khong ton tai, va `python3` chua cai module `pytest`.
+
+
 
 ## Folder Tham Chieu
 
